@@ -13,6 +13,6 @@ Reacl components implement React components. Since Reacl components are entirely
 (defn reagent-component []
   [:div
     [:h1 "A reagent component"]
-    [(r/adapt-react-class
+    [(reagent/adapt-react-class
         (reacl/react-class reacl-component))]])
 ```
